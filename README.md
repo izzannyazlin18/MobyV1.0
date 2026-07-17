@@ -30,9 +30,11 @@ pip install google-genai sounddevice gTTS pygame scipy python-dotenv
 ```
 3. **Configure Environment Variables:**
 Create a .env file in the root directory and add your API credentials:
+```plaintext
 GEMINI_API_KEY=your_actual_api_key_here
-
+```
 4. **Run the Assistant:**
+```bash
 python MOBYV1.0.py
-
+```
    
